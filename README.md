@@ -1,6 +1,6 @@
 # Facebook and Instagram campaign performance
 
-**Saurabh Malik** · [Analytics portfolio](https://github.com/Galilio1208/ecommerce-dashboard/tree/main/portfolio) · [MRI capacity planning](https://github.com/Galilio1208/ecommerce-dashboard/tree/main/portfolio/hospital-capacity-review) · [Grid peak response](https://github.com/Galilio1208/ecommerce-dashboard/tree/main/portfolio/grid-peak-planning)
+**Saurabh Malik** · [Analytics portfolio](https://github.com/Galilio1208) · [MRI capacity planning](https://github.com/Galilio1208/Healthcare-Capacity-Planning-Analytics) · [Grid peak response](https://github.com/Galilio1208/Energy-Demand-Optimization-Analytics)
 
 [Power BI template](MetaAdsReport.pbit) · [Business requirements](Bussiness%20Requirement.pdf) · [Data model](Domain%20Knowledge.pdf) · [Findings](Dashboard%20Insights.pdf)
 
