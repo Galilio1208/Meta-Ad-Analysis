@@ -1,5 +1,7 @@
 # Meta Ads | When would Instagram cost less per purchase?
 
+[![Verify analysis](https://github.com/Galilio1208/Meta-Ad-Analysis/actions/workflows/analysis.yml/badge.svg?branch=main)](https://github.com/Galilio1208/Meta-Ad-Analysis/actions/workflows/analysis.yml) · [Portfolio](https://galilio1208.github.io/Galilio1208/)
+
 [Saurabh Malik](https://github.com/Galilio1208) · [Power BI template](MetaAdsReport.pbit) · [Facebook view](Facebook%20Dashboard.png) · [Instagram view](Instagram%20Dashboard.png) · [Model review and DAX](powerbi/)
 
 **Hold the budget split until actual media prices are available.** At the rates in the two saved views, Instagram would need to cost about **6.7% less per thousand impressions** than Facebook to match its cost per recorded purchase. A higher click-through rate alone makes a poor case for moving money.
