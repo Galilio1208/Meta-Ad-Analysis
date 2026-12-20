@@ -1,0 +1,47 @@
+// Run in Power BI Desktop DAX Query View against the refreshed model.
+// Query-scoped measures can be inspected without changing the original model.
+DEFINE
+    MEASURE 'ad_events'[Reviewed CTR] =
+        DIVIDE ( COALESCE ( [Clicks], 0 ), [Impressions] )
+    MEASURE 'ad_events'[Purchases per click] =
+        DIVIDE ( COALESCE ( [Purchases (Conversions)], 0 ), [Clicks] )
+    MEASURE 'ad_events'[Purchases per 100k impressions] =
+        DIVIDE ( 100000 * COALESCE ( [Purchases (Conversions)], 0 ), [Impressions] )
+    MEASURE 'ad_events'[Engagements per impression] =
+        DIVIDE ( COALESCE ( [Engagements], 0 ), [Impressions] )
+    MEASURE 'ad_events'[Duplicate event rows] =
+        COUNTROWS ( ad_events ) - DISTINCTCOUNT ( ad_events[event_id] )
+    MEASURE 'ad_events'[Distinct users with impressions] =
+        CALCULATE (
+            DISTINCTCOUNTNOBLANK ( ad_events[user_id] ),
+            KEEPFILTERS ( ad_events[event_type] = "Impression" )
+        )
+    MEASURE 'ad_events'[Selected campaign budget] =
+        IF (
+            NOT (
+                ISFILTERED ( ads ) ||
+                ISFILTERED ( users ) ||
+                ISFILTERED ( ad_events ) ||
+                ISFILTERED ( 'Calendar Table' )
+            ),
+            SUM ( campaigns[total_budget] )
+        )
+    MEASURE 'ad_events'[User age title] =
+        SELECTEDVALUE ( 'Select Measure'[Dynamic Title], "Events" ) & " by user age"
+    MEASURE 'ad_events'[Target gender title] =
+        SELECTEDVALUE ( 'Select Measure'[Dynamic Title], "Events" ) & " by target gender"
+
+EVALUATE
+    SUMMARIZECOLUMNS (
+        ads[ad_platform],
+        "Impression rows", [Impressions],
+        "Impression users", [Distinct users with impressions],
+        "Click rows", [Clicks],
+        "Purchase rows", [Purchases (Conversions)],
+        "CTR", [Reviewed CTR],
+        "Purchases per click", [Purchases per click],
+        "Purchases per 100k", [Purchases per 100k impressions],
+        "Duplicate event rows", [Duplicate event rows],
+        "Budget should be blank", [Selected campaign budget]
+    )
+ORDER BY ads[ad_platform]

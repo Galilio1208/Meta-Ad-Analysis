@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
+<title id="title">Why the Instagram rate is lower</title>
+<desc id="desc">Per 100,000 impressions Facebook implies 612.7 purchases. Changing click rate adds 5.2, then changing conversion subtracts 46.3.</desc>
+<rect width="960" height="340" fill="#f3f7fa" rx="10"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#16304c">
+<text x="30" y="35" font-size="14" font-weight="700" fill="#086a64" text-anchor="start">META ADS     /     SAVED POWER BI VIEWS</text>
+<text x="30" y="73" font-size="28" font-weight="700" fill="#16304c" text-anchor="start">Purchase events per 100,000 impressions</text>
+<text x="30" y="103" font-size="16" font-weight="400" fill="#16304c" text-anchor="start">The rate comparison holds exposure constant. Values use rounded dashboard inputs.</text>
+<rect x="30" y="133" width="175" height="5" fill="#1e476f"/>
+<text x="30" y="166" font-size="17" font-weight="600" fill="#1e476f" text-anchor="start">Facebook</text>
+<text x="30" y="215" font-size="34" font-weight="700" fill="#1e476f" text-anchor="start">612.696</text>
+<rect x="215" y="133" width="200" height="5" fill="#08756f"/>
+<text x="215" y="166" font-size="17" font-weight="600" fill="#08756f" text-anchor="start">Change click rate</text>
+<text x="215" y="215" font-size="34" font-weight="700" fill="#08756f" text-anchor="start">+5.210</text>
+<rect x="425" y="133" width="310" height="5" fill="#ae481f"/>
+<text x="425" y="166" font-size="17" font-weight="600" fill="#ae481f" text-anchor="start">Change purchase rate per click</text>
+<text x="425" y="215" font-size="34" font-weight="700" fill="#ae481f" text-anchor="start">−46.254</text>
+<rect x="745" y="133" width="184" height="5" fill="#1e476f"/>
+<text x="745" y="166" font-size="17" font-weight="600" fill="#1e476f" text-anchor="start">Instagram</text>
+<text x="745" y="215" font-size="34" font-weight="700" fill="#1e476f" text-anchor="start">571.652</text>
+<rect y="252" width="960" height="88" fill="#16304c"/>
+<text x="30" y="288" font-size="21" font-weight="600" fill="#ffffff" text-anchor="start">Equal cost per purchase event would require Instagram CPM to be 6.7% lower.</text>
+<text x="30" y="317" font-size="16" font-weight="400" fill="#d6edf3" text-anchor="start">Display rounding gives a range of 6.43% to 6.96%. Actual media prices are unavailable.</text>
+</g></svg>
