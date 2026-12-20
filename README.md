@@ -1,154 +1,32 @@
-# 📊 Meta Ads Performance Analysis  
-## 🚀 **Project Overview**
+# Facebook and Instagram campaign performance
 
-This project analyzes **Meta (Facebook & Instagram) advertising campaign performance** using structured business documentation and an interactive **Power BI dashboard**.
+**Saurabh Malik** · [Analytics portfolio](https://github.com/Galilio1208/ecommerce-dashboard/tree/main/portfolio) · [MRI capacity planning](https://github.com/Galilio1208/ecommerce-dashboard/tree/main/portfolio/hospital-capacity-review) · [Grid peak response](https://github.com/Galilio1208/ecommerce-dashboard/tree/main/portfolio/grid-peak-planning)
 
-The primary objective is to evaluate:
+[Power BI template](MetaAdsReport.pbit) · [Business requirements](Bussiness%20Requirement.pdf) · [Data model](Domain%20Knowledge.pdf) · [Findings](Dashboard%20Insights.pdf)
 
-- Campaign effectiveness  
-- Audience engagement  
-- Conversion funnel performance  
-- Budget utilization & ROI  
+## Where does the funnel diverge?
 
-This project demonstrates end-to-end analytics workflow — from business requirements to insights-driven dashboard reporting.
+Instagram's displayed click-through rate leads by **0.10 percentage points**, but its click-to-purchase conversion trails by **0.39 points**. Before moving budget, compare post-click performance for campaigns with the same objective, audience and attribution window.
 
----
+| Metric | [Facebook](Facebook%20Dashboard.png) | [Instagram](Instagram%20Dashboard.png) |
+| --- | ---: | ---: |
+| Impressions | 216,000 | 123,800 |
+| Click-through rate | 11.76% | 11.86% |
+| Purchases per click | 5.21% | 4.82% |
+| Purchases per impression | 0.61% | 0.57% |
 
-## 🎯 **Business Objectives**
+The values come from the two saved views. The dashboard rounds counts. Multiplying click-through rate by conversion rate reproduces the purchase rate to the displayed precision.
 
-- Track campaign **reach, engagement, and conversions**
-- Measure **ROI and cost efficiency**
-- Identify **best-performing ad formats and platforms**
-- Optimize **audience targeting strategy**
-- Improve **purchase funnel efficiency**
+![Facebook funnel and engagement by time, geography, audience and ad type](Facebook%20Dashboard.png)
 
----
+## How to test a budget change
 
-## 📁 **Project Structure**
+1. **Match campaigns.** Align dates, objectives and attribution rules. Compare format, audience and placement together to separate creative effects from differences in campaign mix.
+2. **Reconcile spend.** Both views show a 2.5M budget. Check the campaign filter and join before treating that as separate platform spend. Use actual spend and attributed revenue for return on ad spend.
+3. **Test the landing experience.** Randomise a page variation within each platform. Use purchases per eligible click as the primary outcome and monitor acquisition cost and order value before scaling.
 
-```
-meta-ads-performance-analysis/
-│
-├── Ads_Report.pbit                        # Power BI Dashboard Template
-├── Business_Requirements_Document.pdf     # Business objectives & KPI definitions
-├── Domain_Knowledge_Document.pdf          # Data model & schema explanation
-├── Dashboard_Insights.pdf                 # Final insights & recommendations
-└── images/                                # Dashboard screenshots
-```
+## Power BI model
 
----
+The [schema](Domain%20Knowledge.pdf) describes an `ad_events` fact table with ads, campaigns and users as dimensions. Aggregate events before joining campaign budgets to avoid repeating spend. Recalculate rates from totals when slicing by time, country or audience.
 
-## 🗂 **Data Model**
-
-The dataset follows a **Star Schema Architecture** for optimized analytical performance.
-
-### ⭐ **Fact Table**
-
-**`ad_events`**
-- Stores impressions, clicks, shares, comments, and purchases
-- Foundation for KPI calculations
-- Enables full funnel analysis
-
-### 📘 **Dimension Tables**
-
-**`ads`**
-- Ad metadata (platform, format, targeting)
-- Enables platform & creative performance analysis  
-
-**`campaigns`**
-- Campaign-level details (budget, duration)
-- Used for ROI, CPC, CPM, and ROAS calculations  
-
-**`users`**
-- Demographic data (gender, age, country, interests)
-- Enables audience segmentation and targeting analysis  
-
----
-
-## 📈 **KPIs Implemented**
-
-- Impressions  
-- Clicks  
-- Engagements  
-- CTR (Click Through Rate)  
-- Engagement Rate  
-- Conversion Rate  
-- Purchase Rate  
-- CPM (Cost per 1000 Impressions)  
-- CPC (Cost per Click)  
-- ROAS (Return on Ad Spend)  
-
----
-
-## 📊 **Dashboard Features**
-
-- **Donut Chart** → Gender-based performance split  
-- **Bar Chart** → Engagement by age group  
-- **Map Visualization** → Country-level performance  
-- **Calendar Heat Map** → Monthly engagement trends  
-- **Stacked Column Chart** → Weekly performance by ad type  
-- **Area Chart** → Hourly engagement patterns  
-- **Matrix View** → Ad type vs platform comparison  
-
----
-
-## 🔎 **Key Insights**
-
-- Strong **top-of-funnel performance** (High CTR & Engagement Rate)  
-- Weak **lower-funnel conversion efficiency**  
-- **Video & Story ads** outperform static formats  
-- Highest engagement from **18–30 age group**  
-- Best engagement time: **Afternoon & Evening slots**  
-
----
-
-## 🛠 **Tools & Technologies Used**
-
-- Power BI  
-- DAX  
-- Star Schema Data Modeling  
-- KPI Framework Design  
-- Business Requirements Documentation  
-
----
-
-## 💡 **What This Project Demonstrates**
-
-✔ Strong business understanding  
-✔ Advanced data modeling skills  
-✔ KPI design & calculation logic  
-✔ Funnel performance analysis  
-✔ Audience segmentation strategy  
-✔ Dashboard design best practices  
-✔ Insight-driven decision making  
-
----
-
-## 📌 **How to Use**
-
-1. Download the `.pbit` file  
-2. Open it using **Power BI Desktop**  
-3. Load the dataset when prompted  
-4. Explore the interactive dashboard  
-
----
-
-## 👨‍💻 **Author**
-
-**Saurabh Malik**  
-Data Analyst | Power BI | SQL | Python  
-
----
-
-## ⭐ **Why This Project Matters**
-
-This project reflects real-world digital marketing analytics where business stakeholders require:
-
-- Performance visibility  
-- Budget optimization  
-- Conversion improvement strategies  
-- Data-backed marketing decisions  
-
-It bridges the gap between **data modeling, business thinking, and executive reporting**.
-
----
+Open the template in Power BI Desktop with compatible source tables. The repository provides the report template, screenshots and documentation. The raw event tables are required for a fresh data load.
