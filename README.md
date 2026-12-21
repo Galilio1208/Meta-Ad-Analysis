@@ -1,5 +1,7 @@
 # Meta Ads | When would Instagram cost less per purchase?
 
+[Interactive case study](https://galilio1208.github.io/Galilio1208/cases/advertising.html) · [2-minute walkthrough](https://galilio1208.github.io/Galilio1208/cases/advertising.html#film) · [Offline dashboard](dashboard.html) · [Implementation plan and acceptance tests](IMPLEMENTATION.md)
+
 [![Verify analysis](https://github.com/Galilio1208/Meta-Ad-Analysis/actions/workflows/analysis.yml/badge.svg?branch=main)](https://github.com/Galilio1208/Meta-Ad-Analysis/actions/workflows/analysis.yml) · [Portfolio](https://galilio1208.github.io/Galilio1208/)
 
 [Saurabh Malik](https://github.com/Galilio1208) · [Power BI template](MetaAdsReport.pbit) · [Facebook view](Facebook%20Dashboard.png) · [Instagram view](Instagram%20Dashboard.png) · [Model review and DAX](powerbi/)
@@ -7,6 +9,12 @@
 **Hold the budget split until actual media prices are available.** At the rates in the two saved views, Instagram would need to cost about **6.7% less per thousand impressions** than Facebook to match its cost per recorded purchase. A higher click-through rate alone makes a poor case for moving money.
 
 ![Starting from Facebook's 612.696 purchase events per 100,000 impressions, changing click rate adds 5.210 and changing purchases per click subtracts 46.254, yielding Instagram's 571.652.](report/funnel.svg)
+
+## Explore the decision
+
+Try **Carousel** and **Video** in the pricing explorer. The [saved format rows](data/saved_formats.csv) imply that carousel could tolerate an Instagram CPM 3.39% higher at parity. Video would require a 14.52% discount. These are price thresholds from rounded rates.
+
+Download the HTML file and open it locally to use the dashboard offline. Run `python refresh_dashboard.py` after rebuilding the analysis, then `python refresh_dashboard.py --check` and `python -m unittest -v` to verify the report.
 
 ## Where the gap opens
 

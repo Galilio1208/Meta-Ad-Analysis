@@ -1,0 +1,9 @@
+platform,format,impressions,clicks,ctr_pct,purchases_per_click_pct,purchases_per_impression_pct
+Facebook,Carousel,48K,6K,11.7,5.1,0.59
+Facebook,Image,51K,6K,11.7,4.9,0.57
+Facebook,Stories,72K,8K,11.8,5.5,0.65
+Facebook,Video,46K,5K,11.9,5.2,0.62
+Instagram,Carousel,39K,5K,11.7,5.2,0.61
+Instagram,Image,37K,5K,12.2,4.3,0.53
+Instagram,Stories,37K,4K,11.7,5.0,0.59
+Instagram,Video,10K,1K,12.0,4.4,0.53
